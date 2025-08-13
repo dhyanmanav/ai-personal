@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Universal PDF Q&A Assistant</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>📄 Universal PDF Q&A Assistant</h1>
+    <button id="theme-toggle">🌙 Toggle Theme</button>
+  </header>
+
+  <main>
+    <section id="upload-section">
+      <input type="file" id="pdf-upload" accept="application/pdf"/>
+      <p>Drag & drop a PDF or click to browse</p>
+    </section>
+
+    <section id="pdf-preview">
+      <canvas id="pdf-canvas"></canvas>
+      <div id="pdf-controls">
+        <button id="prev-page">Previous</button>
+        <span id="page-info">Page <span id="page-num"></span> of <span id="page-count"></span></span>
+        <button id="next-page">Next</button>
+      </div>
+    </section>
+
+    <section id="chat-section">
+      <div id="chat-history"></div>
+      <div id="input-section">
+        <input type="text" id="question-input" placeholder="Ask a question..."/>
+        <button id="ask-btn">Ask</button>
+        <button id="mic-btn">🎤</button>
+        <button id="speak-btn">🔊</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
